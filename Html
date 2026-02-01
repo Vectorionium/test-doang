@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kelompok 3 - XII.2</title>
+    <link rel="stylesheet" href="Tampilan.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="profile.html">Anggota</a>
+            <a href="character.html">Kenangan</a> 
+        </div>
+        <div class="nav-actions">
+            <button type="button" class="btn btn-search">Search</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p class="hero-tag">Kelompok 3</p>
+        <h1>Kenangan Kelas XII.2</h1>
+        <p class="hero-desc">
+            Selamat datang di halaman kenangan kelas XII.2! Di sini, kami mengabadikan momen-momen berharga.
+        </p>
+    </section>
+
+    <section class="carousel-section">
+        <h2>Ringkasan</h2>
+        <div class="carousel-track">
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="awal kelas 11.jpeg" /></div>
+                <span class="name">Foto Awal Kelas 11</span>
+            </button>
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="Foto kelas 11 (1).jpeg" /></div>
+                <span class="name">Foto kelas 11 </span>
+            </button>
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="Study camp cowo.jpeg" /></div>
+                <span class="name">Study Campus</span>
+            </button>
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="Ultah Bu Alfi.jpeg" /></div>
+                <span class="name">Ulang Tahun Bu Alfi</span>
+            </button>
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="Study camp cewe.jpeg" /></div>
+                <span class="name">Study Campus</span>
+            </button>
+            <button type="button" class="character-card">
+                <div class="img-wrap"><img src="Kerja Bakti.jpeg" alt="Kerja Bakti" /></div>
+                <span class="name">Kerja Bakti</span>
+            </button>
+            <div class="character-card">
+                <video controls style="width: 100%; border-radius: 8px;">
+                    <source src="Trend.mp4" type="video/mp4">
+                </video>
+                <span class="name">Trend Video</span>
+            </div>
+        </div>
+    </section>
+
+    <h2><p>Instagram: <a href="https://www.instagram.com/exiitwo.zone" target="_blank">exiitwo.zone</a></p></h2>
+
+    <div class="img-lightbox" id="img-lightbox" aria-hidden="true">
+        <div class="img-lightbox-content">
+            <button class="img-lightbox-close" id="img-lightbox-close">×</button>
+            <div class="img-lightbox-viewport" id="img-lightbox-viewport">
+                <div class="img-lightbox-inner" id="img-lightbox-inner">
+                    <img id="img-lightbox-img" src="" alt="" />
+                </div>
+            </div>
+            <div class="img-lightbox-toolbar">
+                <button id="img-zoom-out" class="img-lightbox-zoom-btn">−</button>
+                <button id="img-zoom-reset" class="img-lightbox-zoom-btn">100%</button>
+                <button id="img-zoom-in" class="img-lightbox-zoom-btn">+</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-overlay" id="search-overlay" aria-hidden="true">
+        <div class="search-box">
+            <input type="search" id="search-input" placeholder="Search..." autocomplete="off" />
+            <button id="search-go" class="btn btn-info">Search</button>
+            <button id="search-close" class="search-close">×</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
